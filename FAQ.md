@@ -1,13 +1,13 @@
 #### 为什么组件样式很大/如何做响应式适配？   
-当页面中组件样式很大时，请先右键查看元素，确认元素样式单位是否为`px`，如果是`px`，可很有可能是因为适配方案没有做或者不当引起。产出包lib目录中的组件样式以px为单位，并且以iPhone6屏幕 “物理像素” 宽度750为基准 (即普通 “逻辑像素” 值的2倍大小)，这样可以方便使用者自定义适配方案。
+当页面中组件样式很大时，请先右键查看元素，确认元素样式单位是否为`px`，如果是`px`，可很有可能是因为适配方案没有做或者不当引起。产出包lib目录中的组件样式以`px`为单位，并且以iPhone6屏幕 “物理像素” 宽度750为基准 (即普通 “逻辑像素” 值的2倍大小)，这样可以方便使用者自定义适配方案。
 
 支持的适配方案有以下两种：
 
 ##### Rem
 
-第一步，先将PX转换成Rem（转换比例可根据实际情况而定），相关配置可参考[使用前准备 - Px to Rem](https://didi.github.io/mand-mobile/#/docs/started?anchor=%3Ccode%3EPx%3C%2Fcode%3E%20to%20%3Ccode%3ERem%3C%2Fcode%3E)
+第一步，先将`px`转换成`rem`（转换比例可根据实际情况而定），相关配置可参考[使用前准备 - Px to Rem](https://didi.github.io/mand-mobile/#/docs/started?anchor=%3Ccode%3EPx%3C%2Fcode%3E%20to%20%3Ccode%3ERem%3C%2Fcode%3E)
 
-第二步，运行时动态调整Rem，可参考如下代码：
+第二步，运行时动态调整`rem`，可参考如下代码：
 
 ```javascript
 (function (window, document) {
