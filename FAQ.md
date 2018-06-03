@@ -56,7 +56,7 @@ For some scenarios that do not consider compatibility, you can directly import t
 
 First of all, determine the way to introduce the components, the full introduction or on-demand introduction, many of these problems are often caused because the on-demand loading configuration is not effective and did not take effect led to the full introduction of components.
 
-For on-demand introduction, components will automatically load dependencies, but for the full introduction of the need to manually introduce styles, refer to[引入方式](https://didi.github.io/mand-mobile/#/docs/started?anchor=%E5%BC%95%E5%85%A5)。
+For on-demand introduction, components will automatically load dependencies, but for the full introduction of the need to manually introduce styles, refer to [引入方式](https://didi.github.io/mand-mobile/#/docs/started?anchor=%E5%BC%95%E5%85%A5)。
 
 #### Why component theme customization does not take effect?
 
