@@ -50,7 +50,7 @@ It is also possible to quickly initialize a new project using the official man-t
 
 ##### vh/vw
 
-For some scenarios that do not consider compatibility, you can directly import the code in `lib-vw` in the output package. The style unit is `vh/vw`, refer to [产出包](https://didi.github.io/mand-mobile/#/docs/started?anchor=%E4%BA%A7%E5%87%BA%E5%8C%85%E7%9B%AE%E5%BD%95) Code in vw`, style unit is `vh/vw`.
+For some scenarios that do not consider compatibility, you can directly import the code in `lib-vw` in the output package. The style unit is `vh/vw`, refer to [产出包](https://didi.github.io/mand-mobile/#/docs/started?anchor=%E4%BA%A7%E5%87%BA%E5%8C%85%E7%9B%AE%E5%BD%95).
 
 #### Why does the component have no style?
 
