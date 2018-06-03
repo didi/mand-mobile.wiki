@@ -1,6 +1,14 @@
 Scroller from normal scroll, pinch & pull      
 
-[Demo](http://zynga.github.io/scroller/demo/dom-snapping.html)     
+<!-- TOC -->
+
+- [Usage](#usage)
+- [Options](#options)
+- [Public API](#public-api)
+- [Event API](#event-api)
+- [Demo](http://zynga.github.io/scroller/demo/dom-snapping.html)     
+
+<!-- /TOC -->
 
 #### Usage
 
