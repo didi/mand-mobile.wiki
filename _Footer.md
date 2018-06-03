@@ -1,0 +1,2 @@
+<p align="center">Welcome to the Mand Mobile wiki! Please check our <a href="https://didi.github.io/mand-mobile" targe-"_blank">homepage</a>.</p>
+<p align="center">Copyright © 2012-2018 Didi Chuxing. All Rights Reserved</p>
