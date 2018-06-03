@@ -17,4 +17,12 @@
 </div>
 <br>
 <br>
-<p align="center" style="font-size:12px">Welcome to the Mand Mobile wiki! Please check our <a href="https://didi.github.io/mand-mobile" targe-"_blank">homepage</a>.</p>
+<p align="center">Welcome to the Mand Mobile wiki! Please check our <a href="https://didi.github.io/mand-mobile" targe-"_blank">homepage</a>.</p>
+<br>
+<br>
+
+#### Components
+![](http://static.galileo.xiaojukeji.com/static/tms/other/mand-components.jpg)
+
+#### Structure
+![](https://manhattan.didistatic.com/static/manhattan/mand/mand-mobile-structure.jpg)
