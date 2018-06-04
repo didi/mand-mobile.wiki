@@ -31,7 +31,7 @@
     }
     else {
       if (ww > 750) ww = 750;
-      // 下面代码按照比例为100px = 1rem时，此处一定要同pxToRem的转换比例
+      // 下面代码按照比例为100px = 1rem，此处一定要同pxToRem的转换比例
       document.documentElement.style.fontSize = ww * 100 / 750 + 'px';
     }
   }
