@@ -60,4 +60,4 @@ For on-demand introduction, components will automatically load dependencies, but
 
 #### Why component theme customization does not take effect?
 
-The theme customization scheme is based on `stylus`, because it is important to ensure that the source code in `components` is imported, refer to [产出包](https://didi.github.io/mand-mobile/#/docs/started?anchor=%E4%BA%A7%E5%87%BA%E5%8C%85%E7%9B%AE%E5%BD%95) with style unit `vh/vw `.
+The theme customization scheme is based on `stylus`, because it is important to ensure that the source code in `components` is imported, refer to [产出包](https://didi.github.io/mand-mobile/#/docs/started?anchor=%E4%BA%A7%E5%87%BA%E5%8C%85%E7%9B%AE%E5%BD%95).
