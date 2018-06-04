@@ -63,4 +63,4 @@
 
 #### 为什么组件主题定制没有生效？
 
-主题定制方案基于`stylus`，因为请务必确保引入的是`components`内的源码，参考[产出包](https://didi.github.io/mand-mobile/#/docs/started?anchor=%E4%BA%A7%E5%87%BA%E5%8C%85%E7%9B%AE%E5%BD%95)中的`lib-vw`中的代码，样式单位为`vh/vw`。
+主题定制方案基于`stylus`，因为请务必确保引入的是`components`内的源码，参考[产出包](https://didi.github.io/mand-mobile/#/docs/started?anchor=%E4%BA%A7%E5%87%BA%E5%8C%85%E7%9B%AE%E5%BD%95)。
