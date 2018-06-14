@@ -10,7 +10,7 @@
 
 #### Why is the size of the component large and how to make responsive adaptation?
 
-When the size of the components in the page is very large, please check the elements by right-clicking to confirm whether the element style unit is `px`. If it is `px`, it may be caused by the improper or wrong of the adaptation scheme. The component styles in the output package lib directory are specified in `px` units and are based on the iPhone 6 screen's physical pixel width 750 (2 times the size of the normal "logical pixel" value). This facilitates user customization. With the program.
+When the size of the components in the page is very large, please check the elements by right-clicking to confirm whether the element style unit is `px`. If it is `px`, it may be caused by the improper or wrong of the adaptation scheme. The component styles in the output package lib directory are specified in `px` units and are based on the iPhone 6 screen's physical pixel width 750 (2 times the size of the normal "logical pixel" value). This facilitates user customization.
    
 There are two supported adapter schemes:
 
@@ -46,7 +46,7 @@ The second step, dynamic adjustment of `rem` at runtime, can refer to the follow
 })(window, document);
 ```
 
-It is also possible to quickly initialize a new project using the official man-to-mobile template (https://github.com/mand-mobile/mand-mobile-template). All the above related configurations have been integrated internally.
+It is also possible to quickly initialize a new project using the official [mand-mobile-template](https://github.com/mand-mobile/mand-mobile-template). All the above related configurations have been integrated internally.
 
 ##### vh/vw
 
