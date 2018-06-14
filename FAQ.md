@@ -16,7 +16,7 @@ There are two supported adapter schemes:
 
 ##### Rem
 
-The first step, first convert `px` to `rem` (the conversion ratio can be determined according to the actual situation), the relevant configuration can refer to [使用前准备 - Px to Rem](https://didi.github.io/mand-mobile/#/docs/started?anchor=%3Ccode%3EPx%3C%2Fcode%3E%20to%20%3Ccode%3ERem%3C%2Fcode%3E)
+The first step, first convert `px` to `rem` (the conversion ratio can be determined according to the actual situation), the relevant configuration can refer to [Prepare Before Use - Px to Rem](https://didi.github.io/mand-mobile/#/en-US/docs/started?anchor=%3Ccode%3EPx%3C%2Fcode%3E%20to%20%3Ccode%3ERem%3C%2Fcode%3E)
 
 The second step, dynamic adjustment of `rem` at runtime, can refer to the following code:
 
@@ -50,14 +50,14 @@ It is also possible to quickly initialize a new project using the official man-t
 
 ##### vh/vw
 
-For some scenarios that do not consider compatibility, you can directly import the code in `lib-vw` in the output package. The style unit is `vh/vw`, refer to [产出包](https://didi.github.io/mand-mobile/#/docs/started?anchor=%E4%BA%A7%E5%87%BA%E5%8C%85%E7%9B%AE%E5%BD%95).
+For some scenarios that do not consider compatibility, you can directly import the code in `lib-vw` in the output package. The style unit is `vh/vw`, refer to [Release Package Directory](https://didi.github.io/mand-mobile/#/en-US/docs/started?anchor=Release%20Package%20Directory).
 
 #### Why does the component have no style?
 
 First of all, determine the way to introduce the components, the full introduction or on-demand introduction, many of these problems are often caused because the on-demand loading configuration is not effective and did not take effect led to the full introduction of components.
 
-For on-demand introduction, components will automatically load dependencies, but for the full introduction of the need to manually introduce styles, refer to [引入方式](https://didi.github.io/mand-mobile/#/docs/started?anchor=%E5%BC%95%E5%85%A5)。
+For on-demand introduction, components will automatically load dependencies, but for the full introduction of the need to manually introduce styles, refer to [Import](https://didi.github.io/mand-mobile/#/en-US/docs/started?anchor=Import)。
 
 #### Why component theme customization does not take effect?
 
-The theme customization scheme is based on `stylus`, because it is important to ensure that the source code in `components` is imported, refer to [产出包](https://didi.github.io/mand-mobile/#/docs/started?anchor=%E4%BA%A7%E5%87%BA%E5%8C%85%E7%9B%AE%E5%BD%95).
+The theme customization scheme is based on `stylus`, because it is important to ensure that the source code in `components` is imported, refer to [Release Package Directory](https://didi.github.io/mand-mobile/#/en-US/docs/started?anchor=Release%20Package%20Directory).
