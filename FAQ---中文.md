@@ -17,7 +17,7 @@
 
 ##### Rem
 
-第一步，先将`px`转换成`rem`（转换比例可根据实际情况而定），相关配置可参考[使用前准备 - Px to Rem](https://didi.github.io/mand-mobile/#/docs/started?anchor=%3Ccode%3EPx%3C%2Fcode%3E%20to%20%3Ccode%3ERem%3C%2Fcode%3E)
+第一步，先将`px`转换成`rem`（转换比例可根据实际情况而定），相关配置可参考[使用前准备 - Px to Rem](https://didi.github.io/mand-mobile/#/zh-CN/docs/started?anchor=%3Ccode%3EPx%3C%2Fcode%3E%20to%20%3Ccode%3ERem%3C%2Fcode%3E)
 
 第二步，运行时动态调整`rem`，可参考如下代码：
 
