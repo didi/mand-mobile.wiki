@@ -52,15 +52,15 @@
 
 ##### vh/vw
 
-对于一些不太考虑兼容的场景，可直接引入产出包中的`lib-vw`中的代码，样式单位为`vh/vw`，参考[产出包](https://didi.github.io/mand-mobile/#/docs/started?anchor=%E4%BA%A7%E5%87%BA%E5%8C%85%E7%9B%AE%E5%BD%95)中的`lib-vw`中的代码，样式单位为`vh/vw`。
+对于一些不太考虑兼容的场景，可直接引入产出包中的`lib-vw`中的代码，样式单位为`vh/vw`，参考[产出包](https://didi.github.io/mand-mobile/#/zh-CN/docs/started?anchor=%E4%BA%A7%E5%87%BA%E5%8C%85%E7%9B%AE%E5%BD%95)中的`lib-vw`中的代码，样式单位为`vh/vw`。
 
 #### 为什么组件没有样式？
 
 首先要确定组件的引入方式，全量引入或者按需引入，很多此类问题的出现往往是因为按需加载配置有误而没有生效导致了组件全量引入。
 
-对于按需引入，组件会自动的加载依赖，但是对于全量引入需手动引入样式，参考[引入方式](https://didi.github.io/mand-mobile/#/docs/started?anchor=%E5%BC%95%E5%85%A5)。
+对于按需引入，组件会自动的加载依赖，但是对于全量引入需手动引入样式，参考[引入方式](https://didi.github.io/mand-mobile/#/zh-CN/docs/started?anchor=%E5%BC%95%E5%85%A5)。
 
 
 #### 为什么组件主题定制没有生效？
 
-主题定制方案基于`stylus`，因为请务必确保引入的是`components`内的源码，参考[产出包](https://didi.github.io/mand-mobile/#/docs/started?anchor=%E4%BA%A7%E5%87%BA%E5%8C%85%E7%9B%AE%E5%BD%95)。
+主题定制方案基于`stylus`，因为请务必确保引入的是`components`内的源码，参考[产出包](https://didi.github.io/mand-mobile/#/zh-CN/docs/started?anchor=%E4%BA%A7%E5%87%BA%E5%8C%85%E7%9B%AE%E5%BD%95)。
