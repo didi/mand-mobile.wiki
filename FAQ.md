@@ -5,7 +5,7 @@
   - [vh/vw](#vhvw)
 - [Why does the component have no style?](#why-does-the-component-have-no-style)
 - [Why component theme customization does not take effect?](#why-component-theme-customization-does-not-take-effect)
-- [Why is the page smaller than the `mand-mobile` components when `postcss-pxtorem` is configured? (`postcss-pxtorem` configuration problem)](# Why is the page smaller than the `mand-mobile` components when `postcss-pxtorem` is configured? (`postcss-pxtorem` configuration problem))
+- [Why is the page smaller than the `mand-mobile` components when `postcss-pxtorem` is configured? ](# Why is the page smaller than the `mand-mobile` components when `postcss-pxtorem` is configured?)
 
 <!-- /TOC -->
 
