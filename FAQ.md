@@ -5,6 +5,7 @@
   - [vh/vw](#vhvw)
 - [Why does the component have no style?](#why-does-the-component-have-no-style)
 - [Why component theme customization does not take effect?](#why-component-theme-customization-does-not-take-effect)
+- [Why is the page smaller than the `mand-mobile` components when `postcss-pxtorem` is configured? (`postcss-pxtorem` configuration problem)](# Why is the page smaller than the `mand-mobile` components when `postcss-pxtorem` is configured? (`postcss-pxtorem` configuration problem))
 
 <!-- /TOC -->
 
@@ -61,3 +62,7 @@ For on-demand introduction, components will automatically load dependencies, but
 #### Why component theme customization does not take effect?
 
 The theme customization scheme is based on `stylus`, because it is important to ensure that the source code in `components` is imported, refer to [Release Package Directory](https://didi.github.io/mand-mobile/#/en-US/docs/started?anchor=Release%20Package%20Directory).
+
+#### Why is the page smaller than the `mand-mobile` components when `postcss-pxtorem` is configured? (`postcss-pxtorem` configuration problem)
+
+The `mand-mobile` components (750px, 2x) are inconsistent with the benchmark of the page or other third-party component library (375px, 1x), so the rootVaule of `postcss-pxtorem` needs to be set to a different value, so in this case it can no longer be in `.postcssrc.js` settings, and specific configuration for specific directories in [Webpack Rules](https://webpack.js.org/configuration/module/#modulerules). See [issue#103](https://github.com/didi/mand-mobile/issues/103)
