@@ -68,4 +68,4 @@
 
 #### 为什么配置了`postcss-pxtorem`后，页面除了`mand-mobile`组件以外的其他部分变小了？（postcss-pxtorem的配置问题）
 
-`mand-mobile`组件(750px, 2x)与页面或者其他第三方组件库(375px, 1x)的基准不一致，故`postcss-pxtorem`的`rootVaule`需要设置不同的值，因此这种情况下不能再`.postcssrc.js`中统一设置，而需要在webpack rules中针对特定的目录进行特定的配置。可参考[issue#103](https://github.com/didi/mand-mobile/issues/103)
+`mand-mobile`组件(750px, 2x)与页面或者其他第三方组件库(375px, 1x)的基准不一致，故`postcss-pxtorem`的`rootVaule`需要设置不同的值，因此这种情况下不能再`.postcssrc.js`中统一设置，而需要在[Webpack Rules](https://www.webpackjs.com/configuration/module/#module-rules)中针对特定的目录进行特定的配置。可参考[issue#103](https://github.com/didi/mand-mobile/issues/103)
