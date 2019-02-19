@@ -65,4 +65,4 @@ The theme customization scheme is based on `stylus`, because it is important to 
 
 #### Why is the page smaller than the `mand-mobile` components when `postcss-pxtorem` is configured? (`postcss-pxtorem` configuration problem)
 
-The `mand-mobile` components (750px, 2x) are inconsistent with the benchmark of the page or other third-party component library (375px, 1x), so the rootVaule of `postcss-pxtorem` needs to be set to a different value, so in this case it can no longer be in `.postcssrc.js` settings, and specific configuration for specific directories in [Webpack Rules](https://webpack.js.org/configuration/module/#modulerules). See [issue#103](https://github.com/didi/mand-mobile/issues/103)
+The `mand-mobile` components (750px, 2x) are inconsistent with the benchmark of the page or other third-party component library (375px, 1x), so the rootVaule of `postcss-pxtorem` needs to be set to a different value, so in this case it can't be setted in `.postcssrc.js`, and specific configuration for specific directories in [Webpack Rules](https://webpack.js.org/configuration/module/#modulerules). See [issue#103](https://github.com/didi/mand-mobile/issues/103)
