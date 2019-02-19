@@ -5,13 +5,14 @@
   - [vh/vw](#vhvw)
 - [为什么组件没有样式？](#为什么组件没有样式)
 - [为什么组件主题定制没有生效？](#为什么组件主题定制没有生效)
+- [为什么配置了`postcss-pxtorem`后，页面除了`mand-mobile`组件以外的其他部分变小了？（postcss-pxtorem的配置问题）](#为什么配置了`postcss-pxtorem`后，页面除了`mand-mobile`组件以外的其他部分变小了？（postcss-pxtorem的配置问题）)
 
 <!-- /TOC -->
 
 
 
 #### 为什么组件尺寸很大/如何做响应式适配？   
-当页面中组件尺寸很大时，请先右键查看元素，确认元素样式单位是否为`px`，如果是`px`，可很有可能是因为适配方案没有做或者不当引起。产出包lib目录中的组件样式以`px`为单位，并且以iPhone6屏幕 “物理像素” 宽度750为基准 (即普通 “逻辑像素” 值的2倍大小)，这样可以方便使用者自定义适配方案。
+当页面中组件尺寸很大时，请先右键查看元素，确认元素样式单位是否为`px`，如果是`px`，可很有可能是因为适配方案没有做或者不当引起。产出包lib目录中的组件样式以`px`为单位，并且以iPhone6屏幕 “物理像素” 宽度**750**为基准 (即普通 “逻辑像素” 值的2倍大小)，这样可以方便使用者自定义适配方案。
 
 支持的适配方案有以下两种：
 
@@ -64,3 +65,7 @@
 #### 为什么组件主题定制没有生效？
 
 主题定制方案基于`stylus`，因为请务必确保引入的是`components`内的源码，参考[产出包](https://didi.github.io/mand-mobile/#/zh-CN/docs/started?anchor=%E4%BA%A7%E5%87%BA%E5%8C%85%E7%9B%AE%E5%BD%95)。
+
+#### 为什么配置了`postcss-pxtorem`后，页面除了`mand-mobile`组件以外的其他部分变小了？（postcss-pxtorem的配置问题）
+
+`mand-mobile`组件(750px, 2x)与页面或者其他第三方组件库(375px, 1x)的基准不一致，故`postcss-pxtorem`的`rootVaule`需要设置不同的值，因此这种情况下不能再`.postcssrc.js`中统一设置，而需要在webpack rules中针对特定的目录进行特定的配置。可参考[issue#103](https://github.com/didi/mand-mobile/issues/103)
