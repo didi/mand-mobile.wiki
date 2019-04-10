@@ -1,6 +1,4 @@
-
 <!-- TOC -->
-
 - [how to use](#how-to-use)
 - [isProd: boolean](#isprod-boolean)
 - [inBrowser: boolean](#inbrowser-boolean)
@@ -18,9 +16,12 @@
 - [compareObjects (object0: Object | Array, object1: Object | Array): Boolean](#compareobjects-object0-object--array-object1-object--array-boolean)
 - [getDpr(): Number](#getdpr-number)
 - [functionToUrl(fn): Blob](#functiontourlfn-blob)
+- [debounce(fn = noop, delay = 300): Function](#debouncefn--noop-delay--300-function)
+- [throttle(fn = noop, interval = 300): Function](#throttlefn--noop-interval--300-function)
 - [randomId(prefix = '', length = 8): String](#randomidprefix---length--8-string)
-
+- [transformCamelCase(str: String): String](#transformcamelcasestr-string-string)
 <!-- /TOC -->
+
 #### how to use
 
 ```
@@ -193,10 +194,42 @@ getDpr() // 3
 
 transform a Function to Blob Url
 
+#### debounce(fn = noop, delay = 300): Function
+
+creates a debounced function that delays invoking fn until after delay milliseconds
+
+```javascript
+const debouceFn = Functions.debouce(() => {
+  console.log('xxx')
+}, 300)
+
+debouceFn()
+debouceFn()
+debouceFn() // xxx
+```
+
+#### throttle(fn = noop, interval = 300): Function
+
+creates a throttled function that only invokes fn at most once per every interval milliseconds
+
+```javascript
+const throttleFn = Functions.throttle(() => {
+  console.log('xxx')
+}, 300)
+
+throttleFn() // xxx
+throttleFn()
+throttleFn()
+```
+
 #### randomId(prefix = '', length = 8): String
 
- generate random id
+generate random id
 
 ```javascript
 randomId('input-item') // input-item-78756391
 ```
+
+#### transformCamelCase(str: String): String
+
+kebab-case -> camelCase
