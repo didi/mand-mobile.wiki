@@ -11,7 +11,8 @@
 |message|示例特殊提示|String|-|
 |messageEnUS|英文版示例特殊提示|String|-|
 |simple|示例只保留内容，不带外框|Boolean|`false`|
-|align|示例在左侧或右侧一列|String|left/right|
+|align|示例在左侧或右侧一列|String|left/center/right|
+|background|示例背景色|String|`#f9fafb `|
 
 ## 使用示例
 
