@@ -18,7 +18,7 @@
 
 * /components/button/demo/cases/demo0.vue
 
-```
+```js
 export default {
   /* DELETE */
   title: '',
