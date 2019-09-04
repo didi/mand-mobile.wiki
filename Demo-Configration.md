@@ -20,6 +20,9 @@
 
 ```
 export default {
-  title: ''
+  /* DELETE */
+  title: '',
+  titleEnUS: ''
+  /* DELETE */
 }
 ```
